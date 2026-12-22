@@ -1,0 +1,1 @@
+{"required":true,"package":"dev.astra.mixin","compatibilityLevel":"JAVA_21","client":["ZoomMixin","CrosshairMixin","TimeMixin","MouseMixin"],"injectors":{"defaultRequire":1}}
